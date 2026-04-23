@@ -1,9 +1,9 @@
 # Documentación del proyecto
 
 ## Módulos
--Usuarios
--Productos
--Ventas
+- Usuarios
+- Productos
+- Ventas
 
 ## Instalación
 1. Clonar repositorio
